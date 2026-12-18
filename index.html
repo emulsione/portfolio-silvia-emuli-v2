@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silvia Emuli_Portfolio</title>
+  <meta name="description" content="Silvia Emuli_Portfolio. Product & Service Designer. Selected works in Service Design, UX/UI, Digital Products, Brand Identity and Art Direction.">
+  
+  <!-- Swiss Neo-Grotesque Typography matching reference -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="v2-body">
+
+  <!-- BRIEF 3D EXTRUDED SPINNING MONOGRAM PRELOADER -->
+  <div class="v2-preloader" id="v2-preloader" aria-hidden="true">
+    <canvas class="v2-preloader-pixel-bg" id="v2-preloader-pixel-bg"></canvas>
+    <div class="v2-preloader-stage" id="v2-preloader-stage">
+      <div class="v2-preloader-extrude" id="v2-preloader-extrude"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MINIMAL TOP NAVIGATION BAR
+       Left: Transparent Monogram + Silvia Emuli_Portfolio
+       Right: Who am I · Contacts
+       ========================================================================= -->
+  <header class="top-bar" id="top-bar">
+    <a href="#home" class="brand-logo" id="home-logo-btn" aria-label="Silvia Emuli Home">
+      <img src="assets/logo-white.png" alt="Silvia Emuli Monogram" class="logo-img">
+    </a>
+
+    <nav class="top-nav-actions" aria-label="Primary">
+      <button type="button" class="top-nav-item" id="work-btn">
+        Selected work
+      </button>
+      <button type="button" class="top-nav-item" id="whoami-btn">
+        About me
+      </button>
+      <button type="button" class="top-nav-item" id="contacts-btn">
+        Contacts
+      </button>
+    </nav>
+
+    <div class="top-bar-right">
+      <button type="button" class="top-nav-item v2-lang-toggle" id="lang-toggle-btn" aria-label="Switch language EN / IT">
+        <span class="v2-lang-opt is-active" data-lang="en">EN</span><span class="v2-lang-sep">/</span><span class="v2-lang-opt" data-lang="it">IT</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       HOME VIEW V2: 3-ACT EDITORIAL ARCHITECTURE
+       ACT 1: Live-Typed & Unpacking Hero ("Problem Framer")
+       ACT 2: Dark Full-Bleed Scroll-Reveal Manifesto Band
+       ACT 3: Iconic Selected Work Totem with Narrative Tags & Blur-Focus
+       ========================================================================= -->
+  <main class="home-stage v2-home-stage" id="home-stage">
+
+    <!-- ACT 1: EDITORIAL POSTER HERO (STICKY RUNWAY + PORTRAIT + SCROLL-DRIVEN CARD DECK) -->
+    <div class="v2-hero-runway" id="v2-hero-runway">
+      <section class="v2-hero-section" id="v2-hero" aria-label="Introduction">
+        <canvas class="v2-hero-pixel-canvas" id="v2-hero-pixel-canvas" aria-hidden="true"></canvas>
+
+        <!-- Centered Monochrome Cutout Portrait (anchored flush to bottom edge) -->
+        <figure class="v2-hero-portrait-layer" id="v2-hero-portrait-layer" aria-hidden="true">
+          <img src="assets/about/portrait-friendly-hd.png?v=3" alt="Portrait of Silvia Emuli" class="v2-hero-portrait-img" />
+        </figure>
+
+        <!-- Editorial 2-Side Content Grid Framing the Portrait -->
+        <div class="v2-hero-poster-grid">
+
+          <!-- LEFT COLUMN: PROBLEM FRAMER + ABOUT + CTA -->
+          <div class="v2-hero-left">
+            <div class="v2-poster-title-block">
+              <h1 class="v2-poster-title">
+                <span class="v2-poster-line-1">PROBLEM</span>
+                <span class="v2-poster-line-2">FRAMER</span>
+              </h1>
+            </div>
+
+            <div class="v2-poster-about">
+              <p class="v2-poster-bio">
+                Hi, I'm <strong>Silvia Emuli</strong>.<br>Strategic Service &amp; Digital Product Designer.
+              </p>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: SCROLL-DRIVEN EDITORIAL CARD DECK (How I frame · How I collaborate · Where I thrive) -->
+          <div class="v2-hero-right">
+            <div class="v2-pillar-deck" id="v2-pillar-deck" aria-label="How I work">
+              <article class="v2-pillar-card" data-card="0">
+                <span class="v2-pillar-card-num">1</span>
+                <div class="v2-pillar-card-content">
+                  <h2 class="v2-pillar-card-title">How I frame</h2>
+                  <p class="v2-pillar-card-copy">I step back before jumping in. I need to see the full system, question the brief, and understand what is actually broken.</p>
+                </div>
+              </article>
+
+              <article class="v2-pillar-card" data-card="1">
+                <span class="v2-pillar-card-num">2</span>
+                <div class="v2-pillar-card-content">
+                  <h2 class="v2-pillar-card-title">How I collaborate</h2>
+                  <p class="v2-pillar-card-copy">I naturally work across boundaries, keeping teams, clients, and real-world constraints moving in the same direction.</p>
+                </div>
+              </article>
+
+              <article class="v2-pillar-card" data-card="2">
+                <span class="v2-pillar-card-num">3</span>
+                <div class="v2-pillar-card-content">
+                  <h2 class="v2-pillar-card-title">Where I thrive</h2>
+                  <p class="v2-pillar-card-copy">Complex challenges starting from zero, especially in spaces like Healthcare and Mobility where thoughtful design genuinely matters.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="v2-pillar-progress" id="v2-pillar-progress" aria-hidden="true">
+              <span class="v2-pillar-progress-seg is-active"></span>
+              <span class="v2-pillar-progress-seg"></span>
+              <span class="v2-pillar-progress-seg"></span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="v2-cursor-scroll-pill" id="v2-cursor-scroll-pill" aria-hidden="true">
+          <span aria-hidden="true">↓</span> Scroll
+        </div>
+      </section>
+    </div>
+
+    <!-- ACT 2: FULL-BLEED DARK MANIFESTO BAND (SCROLL-SCRUBBED WORD REVEAL) -->
+    <section class="v2-manifesto-section" id="v2-manifesto" aria-label="Design Manifesto">
+      <div class="v2-manifesto-inner">
+        <p class="v2-manifesto-text" id="v2-manifesto-text">
+          Coming from
+          <span class="v2-m-key" data-index="01" data-title="Industrial to systems" data-note="Trained in Industrial Design before moving into Product Service Systems, I keep strategy grounded in tangible reality.">physical design into digital systems,</span>
+          I still care about
+          <span class="v2-m-key" data-index="02" data-title="Real-world clarity" data-note="Whether it is a digital flow or a physical touchpoint, clarity only counts when someone actually uses it.">how things work in real hands,</span>
+          balancing
+          <span class="v2-m-key" data-index="03" data-title="People first" data-note="Listening closely to what genuinely helps people, without adding friction or over-designing.">honest human needs</span>
+          with
+          <span class="v2-m-key" data-index="04" data-title="Feasibility" data-note="Checking viability, budgets, and partnerships so ideas survive outside a slide deck.">constraints that actually hold up.</span>
+        </p>
+
+        <!-- Hidden by default: appears smoothly only on hover -->
+        <div class="v2-manifesto-popover" id="v2-manifesto-popover" aria-live="polite" aria-hidden="true">
+          <p class="v2-popover-body" id="v2-popover-body"></p>
+        </div>
+      </div>
+
+      <div class="v2-post-cards-cta">
+        <button type="button" class="v2-solid-cta v2-solid-cta-light" id="v2-hero-whoami-btn">
+          About me <span aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ACT 3: SELECTED WORK (3D CYLINDRICAL ROTATING CARD CAROUSEL) -->
+    <section class="v2-projects-section" id="v2-projects" aria-label="Selected Work">
+      <div class="v2-projects-header">
+        <h2 class="v2-projects-title">Selected work</h2>
+      </div>
+
+      <div class="v2-carousel-scene" id="v2-carousel-scene">
+        <div class="v2-carousel-ring" id="v2-carousel-ring" role="region" aria-label="Selected projects 3D carousel"></div>
+      </div>
+    </section>
+
+    <!-- ACT 4: CLOSING CTA (STANDALONE BLACK SECTION) -->
+    <section class="v2-closing-section" id="v2-closing" aria-label="Contacts">
+      <div class="v2-closing-cta">
+        <p class="v2-closing-heading">Have a challenge<br>in mind?</p>
+        <button type="button" class="v2-solid-cta v2-solid-cta-light" id="v2-closing-contact-btn">
+          Contacts <span aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       "WHO AM I?" & "CONTACTS" OVERLAY (Bento Minimalist Design)
+       ========================================================================= -->
+  <section class="overlay-page" id="whoami-page" aria-hidden="true">
+        <!-- TAB 1: WHO AM I (3 Core Areas: What I Do, What I Use, Things You Wouldn't Expect) -->
+    <div class="whoami-tab-panel is-active" id="panel-whoami" role="tabpanel">
+      <div class="aim-whoami-wrapper ab-v2-banded">
+
+        <!-- BAND 1 (BLACK): SEATED PORTRAIT RESTING ON TITLE + META + PERSONAL SYNTHESIS -->
+        <section class="ab-band ab-band-dark ab-intro-band" id="ab-bio">
+          <div class="ab-band-inner ab-intro-header">
+            <div class="ab-intro-hero-lockup">
+              <figure class="ab-intro-portrait">
+                <img src="assets/about/portrait-friendly-hd.png?v=3" alt="Portrait of Silvia Emuli" class="ab-intro-portrait-img" />
+              </figure>
+              <h1 class="ab-intro-title">Strategic Service &amp; Digital Product Designer</h1>
+            </div>
+
+            <p class="ab-intro-meta">Based in Milan · Italian, English, Polish</p>
+
+            <p class="ab-intro-lead">
+              Hi, I'm <strong>Silvia</strong>. I studied at <strong>Politecnico di Milano</strong> (BSc in Industrial Design and MSc in Product Service System Design), and today I work across systems, digital products, and strategy. Before jumping into solutions, I like to sit with the mess for a moment, listen to what people actually struggle with, check what can realistically survive, and shape things that quietly work in everyday life, especially in <strong>Healthcare</strong> and <strong>Mobility</strong>.
+            </p>
+
+            <div class="ab-hero-pills-container" id="ab-hero-pills-container">
+              <nav class="ab-hero-pills centered" id="ab-hero-pills-nav" aria-label="Quick Links">
+                <a href="#ab-what-i-use" class="ab-hero-pill-btn prominent" data-target="#ab-what-i-use">
+                  <span class="pill-text">Skills &amp; tools</span>
+                  <span class="pill-arrow">↓</span>
+                </a>
+                <a href="#ab-beyond-design" class="ab-hero-pill-btn prominent" data-target="#ab-beyond-design">
+                  <span class="pill-text">Beyond design</span>
+                  <span class="pill-arrow">↓</span>
+                </a>
+              </nav>
+            </div>
+          </div>
+        </section>
+
+        <!-- BAND 2 (BLACK): 4 VERTICAL 3D FLIP SKILL CARDS + 16 TOOLS (2x8) -->
+        <section class="ab-band ab-band-dark ab-band-divided ab-skills-band" id="ab-what-i-use">
+          <div class="ab-band-inner">
+            <div class="ab-section-header">
+              <h2 class="aim-section-heading">skills and tools</h2>
+              <p class="ab-section-sub">My strengths and my tools</p>
+            </div>
+
+            <!-- 4 VERTICAL INTERACTIVE FLIP CARDS (SAME 260/365 PROPORTION AS HOME) -->
+            <div class="ab-flip-grid ab-flip-grid-4">
+              <div class="ab-flip-card" tabindex="0" role="button" aria-label="Problem Framing and Solving: flip to read">
+                <div class="ab-flip-inner">
+                  <div class="ab-flip-face is-front">
+                    <span class="ab-flip-num">01</span>
+                    <h3 class="ab-flip-title">Problem Framing &amp; Solving</h3>
+                  </div>
+                  <div class="ab-flip-face is-back">
+                    <span class="ab-flip-back-kicker">01 · Problem Framing</span>
+                    <p class="ab-flip-desc">Breaking down complex, ambiguous briefs into clear root issues and structured design directions.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ab-flip-card" tabindex="0" role="button" aria-label="UX and UI Design: flip to read">
+                <div class="ab-flip-inner">
+                  <div class="ab-flip-face is-front">
+                    <span class="ab-flip-num">02</span>
+                    <h3 class="ab-flip-title">UX / UI Design</h3>
+                  </div>
+                  <div class="ab-flip-face is-back">
+                    <span class="ab-flip-back-kicker">02 · UX / UI Design</span>
+                    <p class="ab-flip-desc">Crafting intuitive digital flows, interfaces, and interactive prototypes shaped around real user behavior.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ab-flip-card" tabindex="0" role="button" aria-label="Business Feasibility: flip to read">
+                <div class="ab-flip-inner">
+                  <div class="ab-flip-face is-front">
+                    <span class="ab-flip-num">03</span>
+                    <h3 class="ab-flip-title">Business Feasibility</h3>
+                  </div>
+                  <div class="ab-flip-face is-back">
+                    <span class="ab-flip-back-kicker">03 · Business Feasibility</span>
+                    <p class="ab-flip-desc">Testing economic viability, partnerships, and trade-offs so ideas actually hold up outside a slide deck.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ab-flip-card" tabindex="0" role="button" aria-label="Communication and Facilitation: flip to read">
+                <div class="ab-flip-inner">
+                  <div class="ab-flip-face is-front">
+                    <span class="ab-flip-num">04</span>
+                    <h3 class="ab-flip-title">Communication &amp; Alignment</h3>
+                  </div>
+                  <div class="ab-flip-face is-back">
+                    <span class="ab-flip-back-kicker">04 · Communication</span>
+                    <p class="ab-flip-desc">Acting as the glue across multidisciplinary teams and stakeholders, turning complex choices into shared clarity.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 16 TOOLS IN ORIGINAL 2x8 CLEAN GRID -->
+            <div class="ab-tools-row-wrap ab-tools-on-dark">
+              <div class="ab-tool-icons-row">
+                <div class="ab-tool-tile white-card" title="Figma">
+                  <svg class="ab-tool-svg" viewBox="0 0 38 57" aria-hidden="true">
+                    <path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" fill="#000000" opacity="0.6"/>
+                    <path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z" fill="#000000" opacity="0.9"/>
+                    <path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#000000" opacity="0.75"/>
+                    <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#000000"/>
+                    <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#000000" opacity="0.45"/>
+                  </svg>
+                  <span class="ab-tool-name">Figma</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Notion">
+                  <svg class="ab-tool-svg" viewBox="0 0 256 268" aria-hidden="true">
+                    <path fill="#000000" d="M164.09.608 16.092 11.538C4.155 12.573 0 20.374 0 29.726v162.245c0 7.284 2.585 13.516 8.826 21.843l34.789 45.237c5.715 7.284 10.912 8.844 21.825 8.327l171.864-10.404c14.532-1.035 18.696-7.801 18.696-19.24V55.207c0-5.911-2.336-7.614-9.21-12.66l-1.185-.856L198.37 8.409C186.94.1 182.27-.952 164.09.608ZM69.327 52.22c-14.033.945-17.216 1.159-25.186-5.323L23.876 30.778c-2.06-2.086-1.026-4.69 4.163-5.207l142.274-10.395c11.947-1.043 18.17 3.12 22.842 6.758l24.401 17.68c1.043.525 3.638 3.637.517 3.637L71.146 52.095l-1.819.125Zm-16.36 183.954V81.222c0-6.767 2.077-9.887 8.3-10.413L230.02 60.93c5.724-.517 8.31 3.12 8.31 9.879v153.917c0 6.767-1.044 12.49-10.387 13.008l-161.487 9.361c-9.343.517-13.489-2.594-13.489-10.921ZM212.377 89.53c1.034 4.681 0 9.362-4.681 9.897l-7.783 1.542v114.404c-6.758 3.637-12.981 5.715-18.18 5.715-8.308 0-10.386-2.604-16.609-10.396l-50.898-80.079v77.476l16.1 3.646s0 9.362-12.989 9.362l-35.814 2.077c-1.043-2.086 0-7.284 3.63-8.318l9.351-2.595V109.823l-12.98-1.052c-1.044-4.68 1.55-11.439 8.826-11.965l38.426-2.585 52.958 81.113v-71.76l-13.498-1.552c-1.043-5.733 3.111-9.896 8.3-10.404l35.84-2.087Z"/>
+                  </svg>
+                  <span class="ab-tool-name">Notion</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Miro">
+                  <svg class="ab-tool-svg" viewBox="0 0 48 48" aria-hidden="true">
+                    <rect x="3" y="3" width="42" height="42" rx="10" fill="#000000"/>
+                    <path d="M31.5 11h-4.6l3.9 6.8L22.2 11h-4.6l4.2 8.4L13 11H8.4l4.6 11.3L8.4 37h4.6l8.8-17.4L17.6 37h4.6l8.6-18.8L26.9 37h4.6l8.1-21.4z" fill="#ffffff"/>
+                  </svg>
+                  <span class="ab-tool-name">Miro</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Autodesk Inventor">
+                  <svg class="ab-tool-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <path d="M12 9h24l-6 7H18l-6-7z" fill="#000000" opacity="0.95"/>
+                    <path d="M18 16h12l-5 16H19l-1-16z" fill="#000000" opacity="0.8"/>
+                    <path d="M13 32h22l-7 7H12l1-7z" fill="#000000"/>
+                    <path d="M36 9l-6 7 5 16 7-7V9h-6z" fill="#000000" opacity="0.55"/>
+                    <path d="M12 9l6 7-1 16-5-7V9z" fill="#000000" opacity="0.35"/>
+                  </svg>
+                  <span class="ab-tool-name">Inventor</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="KeyShot 3D">
+                  <svg class="ab-tool-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <polygon points="24,4 43,15 24,26 5,15" fill="#000000" opacity="0.88"/>
+                    <polygon points="5,15 24,26 24,44 5,33" fill="#000000" opacity="0.6"/>
+                    <polygon points="24,26 43,15 43,33 24,44" fill="#000000" opacity="1"/>
+                    <circle cx="24" cy="26" r="9" fill="#ffffff"/>
+                    <circle cx="24" cy="26" r="6.5" fill="#000000"/>
+                    <circle cx="24" cy="26" r="3" fill="#ffffff"/>
+                  </svg>
+                  <span class="ab-tool-name">KeyShot</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Adobe Photoshop">
+                  <div class="ab-adobe-app-badge"><span class="adobe-app-code">Ps</span></div>
+                  <span class="ab-tool-name">Photoshop</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Adobe Illustrator">
+                  <div class="ab-adobe-app-badge"><span class="adobe-app-code">Ai</span></div>
+                  <span class="ab-tool-name">Illustrator</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Adobe InDesign">
+                  <div class="ab-adobe-app-badge"><span class="adobe-app-code">Id</span></div>
+                  <span class="ab-tool-name">InDesign</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Adobe Premiere Pro">
+                  <div class="ab-adobe-app-badge"><span class="adobe-app-code">Pr</span></div>
+                  <span class="ab-tool-name">Premiere Pro</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Microsoft Word">
+                  <svg class="ab-tool-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <rect x="16" y="8" width="24" height="32" rx="4" fill="#000000" opacity="0.18"/>
+                    <line x1="22" y1="16" x2="34" y2="16" stroke="#000000" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="22" y1="22" x2="34" y2="22" stroke="#000000" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="22" y1="28" x2="30" y2="28" stroke="#000000" stroke-width="2.5" stroke-linecap="round"/>
+                    <rect x="6" y="12" width="20" height="24" rx="4" fill="#000000"/>
+                    <path d="M10 18l2.2 9.5 2.3-6.5 2.3 6.5 2.2-9.5h-1.8l-1.3 6.2-2-5.7h-1.2l-2 5.7-1.3-6.2H10z" fill="#ffffff"/>
+                  </svg>
+                  <span class="ab-tool-name">Word</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Microsoft PowerPoint">
+                  <svg class="ab-tool-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <rect x="16" y="8" width="24" height="32" rx="4" fill="#000000" opacity="0.18"/>
+                    <circle cx="28" cy="24" r="8" fill="#000000" opacity="0.4"/>
+                    <path d="M28 16v8h8a8 8 0 0 0-8-8z" fill="#000000"/>
+                    <rect x="6" y="12" width="20" height="24" rx="4" fill="#000000"/>
+                    <path d="M12 18h4.5a3.5 3.5 0 0 1 0 7H14v4.5h-2V18zm2 5h2.5a1.5 1.5 0 0 0 0-3H14v3z" fill="#ffffff"/>
+                  </svg>
+                  <span class="ab-tool-name">PowerPoint</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Microsoft Excel">
+                  <svg class="ab-tool-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <rect x="16" y="8" width="24" height="32" rx="4" fill="#000000" opacity="0.18"/>
+                    <rect x="22" y="14" width="6" height="5" fill="#000000" opacity="0.7"/>
+                    <rect x="30" y="14" width="6" height="5" fill="#000000" opacity="0.4"/>
+                    <rect x="22" y="21" width="6" height="5" fill="#000000" opacity="0.4"/>
+                    <rect x="30" y="21" width="6" height="5" fill="#000000" opacity="0.7"/>
+                    <rect x="22" y="28" width="6" height="5" fill="#000000" opacity="0.7"/>
+                    <rect x="30" y="28" width="6" height="5" fill="#000000" opacity="0.4"/>
+                    <rect x="6" y="12" width="20" height="24" rx="4" fill="#000000"/>
+                    <path d="M11 18l3 5-3 6.5h2.3l1.9-4.2 1.9 4.2h2.3l-3-6.5 3-5h-2.3l-1.9 3.8-1.9-3.8H11z" fill="#ffffff"/>
+                  </svg>
+                  <span class="ab-tool-name">Excel</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Google Antigravity">
+                  <img src="assets/about/antigravity-icon.png" alt="Google Antigravity" class="ab-tool-img">
+                  <span class="ab-tool-name">Antigravity</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="ChatGPT">
+                  <svg class="ab-tool-svg" viewBox="0 0 24 24" fill="#000000" aria-hidden="true">
+                    <path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/>
+                  </svg>
+                  <span class="ab-tool-name">ChatGPT</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Anthropic Claude">
+                  <svg class="ab-tool-svg" viewBox="0 0 24 24" fill="#000000" aria-hidden="true">
+                    <path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 3.5589Z"/>
+                  </svg>
+                  <span class="ab-tool-name">Claude</span>
+                </div>
+                <div class="ab-tool-tile white-card" title="Google AI Studio">
+                  <svg class="ab-tool-svg" viewBox="0 0 24 24" fill="#000000" aria-hidden="true">
+                    <path d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/>
+                  </svg>
+                  <span class="ab-tool-name">Google AI Studio</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ab-section-up-wrap">
+              <button type="button" class="ab-hero-pill-btn prominent ab-go-up-btn" aria-label="Scroll back to top of About me">
+                <span class="pill-text">Go up</span>
+                <span class="pill-arrow" aria-hidden="true">↑</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- BAND 3 (BLACK): BEYOND DESIGN (3 VERTICAL 3D FLIP PHOTO CARDS) -->
+        <section class="ab-band ab-band-dark ab-band-divided ab-beyond-clean" id="ab-beyond-design">
+          <div class="ab-band-inner">
+            <div class="ab-section-header">
+              <h2 class="aim-section-heading">beyond design</h2>
+              <p class="ab-section-sub">Discover who I am outside of design</p>
+            </div>
+
+            <div class="ab-flip-grid ab-flip-grid-3">
+              <div class="ab-flip-card ab-flip-photo-card" tabindex="0" role="button" aria-label="DJing: flip to read">
+                <div class="ab-flip-inner">
+                  <div class="ab-flip-face is-front is-photo">
+                    <img src="assets/about/dj-console.jpg" alt="Silvia's DJ Console and Setup" class="ab-flip-photo-img" />
+                    <div class="ab-flip-photo-overlay">
+                      <span class="ab-flip-num">01</span>
+                      <div class="ab-flip-photo-foot">
+                        <h3 class="ab-flip-title">DJing</h3>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="ab-flip-face is-back">
+                    <span class="ab-flip-back-kicker">01 · DJing</span>
+                    <p class="ab-flip-desc">Experimenting with my DJ controller, mixing tracks and discovering new genres to express creativity and switch off.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ab-flip-card ab-flip-photo-card" tabindex="0" role="button" aria-label="Art Direction: flip to read">
+                <div class="ab-flip-inner">
+                  <div class="ab-flip-face is-front is-photo">
+                    <img src="assets/about/art-direction.jpg" alt="Silvia on set directing a shoot" class="ab-flip-photo-img" />
+                    <div class="ab-flip-photo-overlay">
+                      <span class="ab-flip-num">02</span>
+                      <div class="ab-flip-photo-foot">
+                        <h3 class="ab-flip-title">Art Direction</h3>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="ab-flip-face is-back">
+                    <span class="ab-flip-back-kicker">02 · Art Direction</span>
+                    <p class="ab-flip-desc">Collaborating with emerging artists to shape visual identity, communication, and creative direction beyond traditional projects.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ab-flip-card ab-flip-photo-card" tabindex="0" role="button" aria-label="Wheels and Design: flip to read">
+                <div class="ab-flip-inner">
+                  <div class="ab-flip-face is-front is-photo">
+                    <img src="assets/about/moto.jpg" alt="Silvia with her first motorcycle" class="ab-flip-photo-img ab-crop-moto" />
+                    <div class="ab-flip-photo-overlay">
+                      <span class="ab-flip-num">03</span>
+                      <div class="ab-flip-photo-foot">
+                        <h3 class="ab-flip-title">Wheels &amp; Design</h3>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="ab-flip-face is-back">
+                    <span class="ab-flip-back-kicker">03 · Wheels &amp; Design</span>
+                    <p class="ab-flip-desc">Motorcycles and anything on two or four wheels first brought me into design, and still remain one of my strongest creative drives.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ab-section-up-wrap">
+              <button type="button" class="ab-hero-pill-btn prominent ab-go-up-btn" aria-label="Scroll back to top of About me">
+                <span class="pill-text">Go up</span>
+                <span class="pill-arrow" aria-hidden="true">↑</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- TAB 2: CONTACTS (Minimal Swiss Editorial Layout inspired by Reference) -->
+    <div class="whoami-tab-panel" id="panel-contacts" role="tabpanel">
+      <div class="contacts-minimal-container">
+        
+        <div class="contacts-minimal-header">
+          <h1 class="contacts-minimal-title">GET IN TOUCH</h1>
+          <div class="contacts-minimal-email-wrap">
+            <a href="mailto:silvia.emuli@gmail.com" class="contacts-minimal-email">silvia.emuli@gmail.com</a>
+            <button type="button" class="contacts-minimal-copy-btn" id="copy-email-btn" aria-label="Copy email address">
+              <span id="copy-email-label">Copy</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="contacts-minimal-social">
+          <div class="contacts-minimal-social-title">Social:</div>
+          <div class="contacts-minimal-social-links">
+            <a href="https://www.linkedin.com/in/silvia-emuli-designer" target="_blank" rel="noopener noreferrer" class="contacts-minimal-link">LinkedIn</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       EDITORIAL PROJECT PAGE (UNCOMMON-Inspired Alternating Black & White Bands)
+       ========================================================================= -->
+  <section class="overlay-page project-overlay-page" id="project-page" aria-hidden="true">
+    <!-- Dynamic Alternating Black & White Case Study Bands -->
+    <div id="project-case-study-root"></div>
+  </section>
+
+    <!-- Dynamic Alternating Black & White Case Study Bands -->
+    <div id="project-case-study-root"></div>
+  </section>
+
+  <!-- Minimal Lightbox for Inspecting Diagrams & Screens with Deep Zoom -->
+  <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true">
+    <div class="lightbox-top-bar">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-ctrl-btn" id="lightbox-zoom-out" aria-label="Zoom out">−</button>
+        <span class="lightbox-zoom-level" id="lightbox-zoom-level">100%</span>
+        <button type="button" class="lightbox-ctrl-btn" id="lightbox-zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="lightbox-ctrl-btn" id="lightbox-zoom-reset">Reset</button>
+        <button type="button" class="lightbox-close-btn" id="lightbox-close-btn">Close [ESC] ✕</button>
+      </div>
+    </div>
+    <div class="lightbox-viewport" id="lightbox-viewport">
+      <div class="lightbox-stage" id="lightbox-stage">
+        <img src="" alt="" id="lightbox-img">
+      </div>
+    </div>
+  </div>
+
+  <script src="translations-it.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
